@@ -8,7 +8,7 @@
 import { BASE_URL as CONFIG_BASE_URL } from '../config.example';
 import { getAuthHeaders } from './authToken';
 
-const BASE_URL = CONFIG_BASE_URL || 'https://your-backend.example';
+const BASE_URL = CONFIG_BASE_URL || 'https://unhermitical-unmutteringly-hortense.ngrok-free.dev';
 
 async function getBasket(userId) {
   const res = await fetch(`${BASE_URL}/basket/${encodeURIComponent(userId)}`, {
